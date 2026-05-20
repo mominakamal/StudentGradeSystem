@@ -10,7 +10,20 @@ public class Main {
         String name = input.nextLine();
 
         System.out.print("Enter Marks: ");
-        int marks = input.nextInt();
+        int marks = 0;
+
+try {
+
+    System.out.print("Enter Marks: ");
+    marks = input.nextInt();
+
+    if(marks < 0 || marks > 100)
+        throw new Exception("Invalid Marks");
+
+} catch(Exception e) {
+
+    System.out.println(e.getMessage());
+}
 
         String grade;
 
